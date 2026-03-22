@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px 48px 20px;
+}
+
+nav {
+  background-color: #0b3d91;
+  padding: 16px 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  color: #0b3d91;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: #4b5563;
+  margin-bottom: 24px;
+}
+
+.form-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 24px 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="date"] {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: white;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0b3d91;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #082f6b;
+}
+
+.status-message {
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+.error-box {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.apod-card {
+  background-color: white;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 24px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.apod-image {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin: 18px 0;
+}
+
+.apod-meta {
+  margin: 12px 0 18px 0;
+  color: #374151;
+  font-size: 0.98rem;
+}
+
+.apod-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #0b3d91;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.apod-link:hover {
+  text-decoration: underline;
+}
+
+.page-section {
+  margin-top: 12px;
+}
+
+@media (max-width: 700px) {
+  main {
+    padding: 24px 14px 40px 14px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  input[type="date"],
+  button {
+    width: 100%;
+  }
+}
