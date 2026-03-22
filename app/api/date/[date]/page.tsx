@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
-import ApodCard from "../../../components/ApodCard";
-import ErrorMessage from "../../../components/ErrorMessage";
+import ApodCard from "@/components/ApodCard";
+import ErrorMessage from "@/components/ErrorMessage";
 
 interface ApodData {
     title: string;
